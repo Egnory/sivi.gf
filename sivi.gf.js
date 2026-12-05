@@ -1,11 +1,11 @@
 // ==UserScript==
 // @name         sivi.gf
-// @version      1.4
+// @version      1.5
 // @author       sivi
 // @match        https://gf2-bbs.exiliumgf.com/
 // @icon         https://gf2-cn.cdn.sunborngame.com/website/official/web_head.jpg
-// @updateURL    https://raw.githubusercontent.com/Egnory/gf.sivi/refs/heads/main/sivi.gf.js
-// @downloadURL  https://raw.githubusercontent.com/Egnory/gf.sivi/refs/heads/main/sivi.gf.js
+// @updateURL    https://raw.githubusercontent.com/Egnory/sivi.gf/refs/heads/main/sivi.gf.js
+// @downloadURL  https://raw.githubusercontent.com/Egnory/sivi.gf/refs/heads/main/sivi.gf.js
 // @run-at       document-start
 // @grant        unsafeWindow
 // ==/UserScript==
